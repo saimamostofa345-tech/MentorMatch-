@@ -8,27 +8,45 @@ Mentors can manage their profiles, expertise, pricing, availability, booking req
 
 ---
 
-## 📌 Table of Contents
+📌 Table of Contents
 
--Overview
--Problem Statement
--Proposed Solution
--Project Goals
--Target Users
--Core Features
--User Flows
--Screen Inventory
--Design System
--Booking Experience
--Technical Architecture
--Authentication and Roles
--Data Model
--Accessibility and UX Principles
--Project Structure
--Development Roadmap
--Figma Design File
--Project Status
--Author
+Overview
+
+Problem Statement
+
+Proposed Solution
+
+Project Goals
+
+Target Users
+
+Core Features
+
+User Flows
+
+Screen Inventory
+
+Design System
+
+Booking Experience
+
+Technical Architecture
+
+Authentication and Roles
+
+Data Model
+
+Accessibility and UX Principles
+
+Project Structure
+
+Development Roadmap
+
+Figma Design File
+
+Project Status
+
+Author
 ---
 
 ## 📖 Overview
